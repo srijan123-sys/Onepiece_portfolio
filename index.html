@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Srijan Pradhan - Full-Stack Web Developer & UI/UX Designer. Building Creation Pirates and premium web applications.">
+  <meta name="keywords" content="web developer, full-stack developer, UI/UX designer, portfolio, Creation Pirates">
+  <meta name="author" content="Srijan Pradhan">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Srijan Pradhan | Full-Stack Developer">
+  <meta property="og:description" content="Building high-end web applications, scalable systems, and premium brand identities.">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Srijan Pradhan | Full-Stack Developer">
+  <meta name="twitter:description" content="Building high-end web applications, scalable systems, and premium brand identities.">
+  
+  <title>Srijan | Creation Pirates</title>
+  
+  <!-- Fonts -->
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Three.js + Vanta Clouds -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.clouds.min.js"></script>
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Vanilla Tilt for 3D cards -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+</head>
+<body>
+  <!-- Vanta.js 3D Cloud Background -->
+  <div id="vanta-bg"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">&#9781;</span> Creation<span class="accent">Pirates</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Journey</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#experience" class="mobile-link">Journey</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge glass-chip">
+        <span class="badge-dot"></span>
+        Open to High-Ticket Projects
+      </div>
+
+      <h1 class="hero-name split-text">Srijan</h1>
+
+      <p class="hero-title reveal-text">
+        Full-Stack Web Developer <span class="accent">&</span> UI/UX Designer<span class="accent">.</span>
+      </p>
+
+      <p class="hero-subtitle reveal-text">
+        Building <strong>"Creation Pirates"</strong> &nbsp;|&nbsp; BCA Student at MSU Vadodara<span class="accent">.</span>
+      </p>
+
+      <p class="hero-copy reveal-text">
+        A brutally driven developer building high-end web applications, scalable systems, and premium brand identities.
+      </p>
+
+      <div class="hero-cta reveal-text">
+        <a href="#projects" class="btn btn-primary btn-glow">
+          Explore Work
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          Let's Talk
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>7 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-glass">Get in Touch</a>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title gsap-reveal">
+        <span class="section-num">01.</span> About Me
+      </h2>
+      <div class="about-grid">
+        <div class="glass-card about-card gsap-reveal">
+          <p class="about-lead">
+            I'm scaling a freelancing career and building <strong>Creation Pirates</strong> &mdash;
+            a freelance agency focused on high-end web development and graphic design.
+          </p>
+          <p>
+            I blend technical logic with creative aesthetics, from coding complex systems to
+            editing high-retention videos. Every pixel, every function, every frame &mdash; built to convert.
+          </p>
+        </div>
+        <div class="about-details gsap-reveal">
+          <div class="glass-card detail-card">
+            <div class="detail-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div>
+              <strong>Education</strong>
+              <span>BCA, MSU Vadodara</span>
+            </div>
+          </div>
+          <div class="glass-card detail-card">
+            <div class="detail-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong>Location</strong>
+              <span>Vadodara, Gujarat</span>
+            </div>
+          </div>
+          <div class="glass-card detail-card">
+            <div class="detail-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <div>
+              <strong>Focus</strong>
+              <span>Freelancing & Agency Scale</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE TIMELINE ==================== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title gsap-reveal">
+        <span class="section-num">02.</span> Experience & Leadership
+      </h2>
+      <div class="timeline">
+        <div class="timeline-item gsap-reveal">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <span class="timeline-date">Present</span>
+            <h3>Founder @ Creation Pirates</h3>
+            <p>Scaling a freelance agency focused on high-end web development, graphic design, and premium brand identities for international clients.</p>
+          </div>
+        </div>
+        <div class="timeline-item gsap-reveal">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <span class="timeline-date">Past</span>
+            <h3>Executive Council Innovation Head</h3>
+            <p class="timeline-org">ANON Global Foundation</p>
+            <p>Managed technical operations, hosted online sessions, and created presentation/video materials for the organization.</p>
+          </div>
+        </div>
+        <div class="timeline-item gsap-reveal">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <span class="timeline-date">Ongoing</span>
+            <h3>BCA Student</h3>
+            <p class="timeline-org">The Maharaja Sayajirao University of Baroda</p>
+            <p>Pursuing Bachelor of Computer Applications, building a strong foundation in data structures, algorithms, and modern web technologies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS ==================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title gsap-reveal">
+        <span class="section-num">03.</span> Projects
+      </h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="glass-card project-card tilt-card gsap-reveal">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/><path d="m15 5 3 3"/></svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link-icon" title="View Project">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="#" class="project-link-icon" title="View Code">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Syllabus Track-Master (XP Tracker)</h3>
+          <p>A high-performance productivity web app built with React and Vite, deployed seamlessly on Netlify. Track your syllabus progress like leveling up in a game.</p>
+          <div class="project-tech">
+            <span>React</span><span>Vite</span><span>Netlify</span><span>CSS</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="glass-card project-card tilt-card gsap-reveal">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link-icon" title="View Project">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="#" class="project-link-icon" title="View Code">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Restaurant Ordering System</h3>
+          <p>Full-stack architecture designed for efficient order management. Built as a BCA minor project with a focus on scalable backend and clean UI.</p>
+          <div class="project-tech">
+            <span>Node.js</span><span>Express</span><span>MongoDB</span><span>HTML/CSS</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="glass-card project-card tilt-card gsap-reveal">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m8 21 4-4 4 4"/><path d="M12 17v-6"/></svg>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link-icon" title="View Project">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="#" class="project-link-icon" title="View Code">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Custom Modding & Game Dev</h3>
+          <p>Scripting and visual modding for WWE 2K and GTA San Andreas. Custom textures, gameplay tweaks, and community-shared mods.</p>
+          <div class="project-tech">
+            <span>Scripting</span><span>Modding</span><span>Visual Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title gsap-reveal">
+        <span class="section-num">04.</span> Skills & Arsenal
+      </h2>
+      <div class="skills-container">
+        <!-- Core Dev -->
+        <div class="glass-card skill-group gsap-reveal">
+          <div class="skill-group-header">
+            <div class="skill-group-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m13.5 3-1 18"/><path d="m7 8-4 4 4 4"/><path d="m17 8 4 4-4 4"/></svg>
+            </div>
+            <h3>Core Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">C++</span>
+          </div>
+        </div>
+
+        <!-- Creative & AI -->
+        <div class="glass-card skill-group gsap-reveal">
+          <div class="skill-group-header">
+            <div class="skill-group-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </div>
+            <h3>Creative & AI Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="tag">DaVinci Resolve</span>
+            <span class="tag">Premiere Pro</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Cursor AI</span>
+            <span class="tag">Make.com</span>
+            <span class="tag">n8n</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title gsap-reveal">
+        <span class="section-num">05.</span> Let's Build Something
+      </h2>
+      <div class="contact-wrapper gsap-reveal">
+        <div class="glass-card contact-card">
+          <div class="contact-text">
+            <p class="contact-lead">Got a project that needs a premium touch?</p>
+            <p>Whether it's a full-stack web app, brand identity, or a creative collab &mdash; I'm ready to make it happen. Let's talk.</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:srijan@creationpirates.com" class="contact-item glass-chip">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>srijan@creationpirates.com</span>
+            </a>
+            <a href="https://github.com/srijanpradhan" target="_blank" rel="noopener" class="contact-item glass-chip">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/srijanpradhan" target="_blank" rel="noopener" class="contact-item glass-chip">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://twitter.com/srijanpradhan" target="_blank" rel="noopener" class="contact-item glass-chip">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>Twitter</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <span class="logo-icon">&#9781;</span> Creation<span class="accent">Pirates</span>
+      </div>
+      <p>Designed & Built by <span class="gradient-text">Srijan</span></p>
+      <p class="footer-sub">&copy; 2026. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
