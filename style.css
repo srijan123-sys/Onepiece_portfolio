@@ -1122,6 +1122,36 @@ body.gear5-mode {
   transition: all 0.5s ease;
 }
 
+body.gear5-mode .ocean-bg {
+  background: radial-gradient(ellipse at 20% 50%, rgba(255, 107, 107, 0.08), transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(255, 107, 107, 0.06), transparent 50%), linear-gradient(180deg, #ffffff, #f5f5f5, #e0e0e0) !important;
+}
+
+body.gear5-mode .wave-1 {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120'%3E%3Cpath d='M0,60 C200,120 400,0 600,60 C800,120 1000,0 1200,60 L1200,120 L0,120 Z' fill='rgba(255,107,107,0.1)'/%3E%3C/svg%3E") repeat-x !important;
+}
+
+body.gear5-mode .wave-2 {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120'%3E%3Cpath d='M0,60 C200,120 400,0 600,60 C800,120 1000,0 1200,60 L1200,120 L0,120 Z' fill='rgba(255,107,107,0.06)'/%3E%3C/svg%3E") repeat-x !important;
+}
+
+body.gear5-mode .wave-3 {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120'%3E%3Cpath d='M0,60 C200,120 400,0 600,60 C800,120 1000,0 1200,60 L1200,120 L0,120 Z' fill='rgba(255,107,107,0.04)'/%3E%3C/svg%3E") repeat-x !important;
+}
+
+body.gear5-mode .wave-divider path {
+  fill: #f5f5f5 !important;
+}
+
+body.gear5-mode .gold-particles .particle {
+  background: #ff6b6b !important;
+}
+
+body.gear5-mode .log-pose,
+body.gear5-mode .nav-logo,
+body.gear5-mode .jolly-roger {
+  color: #ff6b6b !important;
+}
+
 body.gear5-mode .hero-name {
   animation: gear5Rainbow 2s linear infinite;
 }

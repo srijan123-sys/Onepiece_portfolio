@@ -286,21 +286,22 @@ function initBountyCardTilt() {
  */
 function initKonamiCode() {
     const sequence = [
-        'ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 
-        'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 
-        'KeyB', 'KeyA'
+        'arrowup', 'arrowup', 'arrowdown', 'arrowdown', 
+        'arrowleft', 'arrowright', 'arrowleft', 'arrowright', 
+        'b', 'a'
     ];
     let position = 0;
 
     window.addEventListener('keydown', (e) => {
-        if (e.code === sequence[position]) {
+        const key = e.key.toLowerCase();
+        if (key === sequence[position]) {
             position++;
             if (position === sequence.length) {
                 activateGear5();
                 position = 0;
             }
         } else {
-            position = 0;
+            position = key === sequence[0] ? 1 : 0;
         }
     });
 
