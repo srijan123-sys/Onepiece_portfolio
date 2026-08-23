@@ -1,23 +1,12 @@
-# Operating System Files
+# IDE & Agent Configs
+.agents/
+.gemini/
+*.vsix
+stale-satellite/
+
+# Temporary Fixes and System Logs
+FINAL_FIX.md
+PERFORMANCE_FIX.md
+GITHUB_UPLOAD.md
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# Editor Files
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# Logs
-*.log
-npm-debug.log*
-
-# Temporary Files
-*.tmp
-.cache/
-
-# Environment Variables
-.env
-.env.local

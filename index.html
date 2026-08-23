@@ -1,376 +1,1035 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Srijan Pradhan - Full-Stack Web Developer & UI/UX Designer. Building Creation Pirates and premium web applications.">
-  <meta name="keywords" content="web developer, full-stack developer, UI/UX designer, portfolio, Creation Pirates">
-  <meta name="author" content="Srijan Pradhan">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Srijan Pradhan | Full-Stack Developer">
-  <meta property="og:description" content="Building high-end web applications, scalable systems, and premium brand identities.">
-  
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Srijan Pradhan | Full-Stack Developer">
-  <meta name="twitter:description" content="Building high-end web applications, scalable systems, and premium brand identities.">
-  
-  <title>Srijan | Creation Pirates</title>
-  
-  <!-- Fonts -->
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <!-- Three.js + Vanta Clouds -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.clouds.min.js"></script>
-  <!-- GSAP + ScrollTrigger -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <!-- Vanilla Tilt for 3D cards -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Srijan Pradhan - Full-Stack Web Developer & Captain of Creation Pirates">
+    <meta property="og:title" content="Srijan | Creation Pirates">
+    <meta property="og:description" content="Srijan Pradhan - Full-Stack Web Developer & Captain of Creation Pirates">
+    <meta property="og:type" content="website">
+    <meta name="x:card" content="summary_large_image">
+    <meta name="theme-color" content="#0a1628">
+    <title>Srijan | Creation Pirates</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&family=JetBrains+Mono:wght@400..600&family=Pirata+One&display=swap" rel="stylesheet">
+    
+    <!-- GSAP for advanced animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Vanta.js 3D Cloud Background -->
-  <div id="vanta-bg"></div>
+    <!-- Skip to content for accessibility -->
+    <a href="#hero" class="skip-link">Skip to content</a>
 
-  <!-- Navigation -->
-  <nav class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#" class="nav-logo">
-        <span class="logo-icon">&#9781;</span> Creation<span class="accent">Pirates</span>
-      </a>
-      <div class="nav-links">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#experience" class="nav-link">Journey</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#contact" class="nav-link">Contact</a>
-      </div>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader" aria-hidden="true">
+        <div class="preloader-inner">
+            <svg class="preloader-skull" width="80" height="80" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="20" fill="#f5f5f5"/>
+                <rect x="40" y="65" width="20" height="15" fill="#f5f5f5"/>
+                <circle cx="43" cy="48" r="4" fill="#111"/>
+                <circle cx="57" cy="48" r="4" fill="#111"/>
+                <polygon points="50,53 47,58 53,58" fill="#111"/>
+                <rect x="42" y="70" width="3" height="6" fill="#111"/>
+                <rect x="48.5" y="70" width="3" height="6" fill="#111"/>
+                <rect x="55" y="70" width="3" height="6" fill="#111"/>
+                <ellipse cx="50" cy="30" rx="35" ry="5" fill="#d4a853"/>
+                <path d="M 30 30 Q 50 5 70 30 Z" fill="#d4a853"/>
+                <path d="M 32 28 Q 50 25 68 28 L 69 31 Q 50 28 31 31 Z" fill="#c62828"/>
+            </svg>
+            <div class="preloader-text">Creation Pirates</div>
+            <div class="preloader-bar"><div class="preloader-progress"></div></div>
+        </div>
     </div>
-  </nav>
 
-  <!-- Mobile Menu -->
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#about" class="mobile-link">About</a>
-    <a href="#experience" class="mobile-link">Journey</a>
-    <a href="#projects" class="mobile-link">Projects</a>
-    <a href="#skills" class="mobile-link">Skills</a>
-    <a href="#contact" class="mobile-link">Contact</a>
-  </div>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- ==================== HERO ==================== -->
-  <section class="hero" id="hero">
-    <div class="hero-content">
-      <div class="hero-badge glass-chip">
-        <span class="badge-dot"></span>
-        Open to High-Ticket Projects
-      </div>
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="cursor-follower" id="cursorFollower" aria-hidden="true"></div>
 
-      <h1 class="hero-name split-text">Srijan</h1>
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+        </svg>
+    </button>
 
-      <p class="hero-title reveal-text">
-        Full-Stack Web Developer <span class="accent">&</span> UI/UX Designer<span class="accent">.</span>
-      </p>
-
-      <p class="hero-subtitle reveal-text">
-        Building <strong>"Creation Pirates"</strong> &nbsp;|&nbsp; BCA Student at MSU Vadodara<span class="accent">.</span>
-      </p>
-
-      <p class="hero-copy reveal-text">
-        A brutally driven developer building high-end web applications, scalable systems, and premium brand identities.
-      </p>
-
-      <div class="hero-cta reveal-text">
-        <a href="#projects" class="btn btn-primary btn-glow">
-          Explore Work
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg>
-        </a>
-        <a href="#contact" class="btn btn-secondary">
-          Let's Talk
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>7 5-5-5-5"/><path d="m13 17 5-5-5-5"/></svg>
-        </a>
-        <a href="#contact" class="btn btn-glass">Get in Touch</a>
-      </div>
-
-      <div class="hero-scroll-hint">
-        <div class="scroll-line"></div>
-        <span>Scroll</span>
-      </div>
+    <!-- 1. Ocean Background -->
+    <div class="ocean-bg" id="oceanBg">
+        <div class="wave wave-1"></div>
+        <div class="wave wave-2"></div>
+        <div class="wave wave-3"></div>
     </div>
-  </section>
+    <div class="gold-particles" id="goldParticles"></div>
 
-  <!-- ==================== ABOUT ==================== -->
-  <section class="section" id="about">
-    <div class="container">
-      <h2 class="section-title gsap-reveal">
-        <span class="section-num">01.</span> About Me
-      </h2>
-      <div class="about-grid">
-        <div class="glass-card about-card gsap-reveal">
-          <p class="about-lead">
-            I'm scaling a freelancing career and building <strong>Creation Pirates</strong> &mdash;
-            a freelance agency focused on high-end web development and graphic design.
-          </p>
-          <p>
-            I blend technical logic with creative aesthetics, from coding complex systems to
-            editing high-retention videos. Every pixel, every function, every frame &mdash; built to convert.
-          </p>
-        </div>
-        <div class="about-details gsap-reveal">
-          <div class="glass-card detail-card">
-            <div class="detail-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-            </div>
-            <div>
-              <strong>Education</strong>
-              <span>BCA, MSU Vadodara</span>
-            </div>
-          </div>
-          <div class="glass-card detail-card">
-            <div class="detail-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <div>
-              <strong>Location</strong>
-              <span>Vadodara, Gujarat</span>
-            </div>
-          </div>
-          <div class="glass-card detail-card">
-            <div class="detail-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-            </div>
-            <div>
-              <strong>Focus</strong>
-              <span>Freelancing & Agency Scale</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== EXPERIENCE TIMELINE ==================== -->
-  <section class="section" id="experience">
-    <div class="container">
-      <h2 class="section-title gsap-reveal">
-        <span class="section-num">02.</span> Experience & Leadership
-      </h2>
-      <div class="timeline">
-        <div class="timeline-item gsap-reveal">
-          <div class="timeline-dot"></div>
-          <div class="glass-card timeline-card">
-            <span class="timeline-date">Present</span>
-            <h3>Founder @ Creation Pirates</h3>
-            <p>Scaling a freelance agency focused on high-end web development, graphic design, and premium brand identities for international clients.</p>
-          </div>
-        </div>
-        <div class="timeline-item gsap-reveal">
-          <div class="timeline-dot"></div>
-          <div class="glass-card timeline-card">
-            <span class="timeline-date">Past</span>
-            <h3>Executive Council Innovation Head</h3>
-            <p class="timeline-org">ANON Global Foundation</p>
-            <p>Managed technical operations, hosted online sessions, and created presentation/video materials for the organization.</p>
-          </div>
-        </div>
-        <div class="timeline-item gsap-reveal">
-          <div class="timeline-dot"></div>
-          <div class="glass-card timeline-card">
-            <span class="timeline-date">Ongoing</span>
-            <h3>BCA Student</h3>
-            <p class="timeline-org">The Maharaja Sayajirao University of Baroda</p>
-            <p>Pursuing Bachelor of Computer Applications, building a strong foundation in data structures, algorithms, and modern web technologies.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== PROJECTS ==================== -->
-  <section class="section" id="projects">
-    <div class="container">
-      <h2 class="section-title gsap-reveal">
-        <span class="section-num">03.</span> Projects
-      </h2>
-      <div class="projects-grid">
-        <!-- Project 1 -->
-        <div class="glass-card project-card tilt-card gsap-reveal">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <div class="project-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/><path d="m15 5 3 3"/></svg>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link-icon" title="View Project">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-              <a href="#" class="project-link-icon" title="View Code">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3>Syllabus Track-Master (XP Tracker)</h3>
-          <p>A high-performance productivity web app built with React and Vite, deployed seamlessly on Netlify. Track your syllabus progress like leveling up in a game.</p>
-          <div class="project-tech">
-            <span>React</span><span>Vite</span><span>Netlify</span><span>CSS</span>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="glass-card project-card tilt-card gsap-reveal">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <div class="project-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link-icon" title="View Project">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-              <a href="#" class="project-link-icon" title="View Code">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3>Restaurant Ordering System</h3>
-          <p>Full-stack architecture designed for efficient order management. Built as a BCA minor project with a focus on scalable backend and clean UI.</p>
-          <div class="project-tech">
-            <span>Node.js</span><span>Express</span><span>MongoDB</span><span>HTML/CSS</span>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="glass-card project-card tilt-card gsap-reveal">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <div class="project-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m8 21 4-4 4 4"/><path d="M12 17v-6"/></svg>
-            </div>
-            <div class="project-links">
-              <a href="#" class="project-link-icon" title="View Project">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-              <a href="#" class="project-link-icon" title="View Code">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3>Custom Modding & Game Dev</h3>
-          <p>Scripting and visual modding for WWE 2K and GTA San Andreas. Custom textures, gameplay tweaks, and community-shared mods.</p>
-          <div class="project-tech">
-            <span>Scripting</span><span>Modding</span><span>Visual Design</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== SKILLS ==================== -->
-  <section class="section" id="skills">
-    <div class="container">
-      <h2 class="section-title gsap-reveal">
-        <span class="section-num">04.</span> Skills & Arsenal
-      </h2>
-      <div class="skills-container">
-        <!-- Core Dev -->
-        <div class="glass-card skill-group gsap-reveal">
-          <div class="skill-group-header">
-            <div class="skill-group-icon">
-              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m13.5 3-1 18"/><path d="m7 8-4 4 4 4"/><path d="m17 8 4 4-4 4"/></svg>
-            </div>
-            <h3>Core Development</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="tag">JavaScript</span>
-            <span class="tag">React.js</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">Express.js</span>
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <span class="tag">MongoDB</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Python</span>
-            <span class="tag">Java</span>
-            <span class="tag">C++</span>
-          </div>
-        </div>
-
-        <!-- Creative & AI -->
-        <div class="glass-card skill-group gsap-reveal">
-          <div class="skill-group-header">
-            <div class="skill-group-icon">
-              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-            </div>
-            <h3>Creative & AI Tools</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="tag">DaVinci Resolve</span>
-            <span class="tag">Premiere Pro</span>
-            <span class="tag">Figma</span>
-            <span class="tag">Canva</span>
-            <span class="tag">Cursor AI</span>
-            <span class="tag">Make.com</span>
-            <span class="tag">n8n</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== CONTACT ==================== -->
-  <section class="section" id="contact">
-    <div class="container">
-      <h2 class="section-title gsap-reveal">
-        <span class="section-num">05.</span> Let's Build Something
-      </h2>
-      <div class="contact-wrapper gsap-reveal">
-        <div class="glass-card contact-card">
-          <div class="contact-text">
-            <p class="contact-lead">Got a project that needs a premium touch?</p>
-            <p>Whether it's a full-stack web app, brand identity, or a creative collab &mdash; I'm ready to make it happen. Let's talk.</p>
-          </div>
-          <div class="contact-links">
-            <a href="mailto:srijan@creationpirates.com" class="contact-item glass-chip">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              <span>srijan@creationpirates.com</span>
+    <!-- 2. Navigation -->
+    <nav id="nav" class="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo" aria-label="Creation Pirates Home">
+                <svg width="32" height="32" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <!-- Crossed bones -->
+                    <rect x="20" y="70" width="60" height="8" rx="4" transform="rotate(25 50 74)" fill="#e0e0e0"/>
+                    <rect x="20" y="70" width="60" height="8" rx="4" transform="rotate(-25 50 74)" fill="#e0e0e0"/>
+                    <!-- Skull -->
+                    <circle cx="50" cy="50" r="20" fill="#f5f5f5"/>
+                    <rect x="40" y="65" width="20" height="15" fill="#f5f5f5"/>
+                    <!-- Eyes -->
+                    <circle cx="43" cy="48" r="4" fill="#111"/>
+                    <circle cx="57" cy="48" r="4" fill="#111"/>
+                    <!-- Nose -->
+                    <polygon points="50,53 47,58 53,58" fill="#111"/>
+                    <!-- Teeth -->
+                    <rect x="42" y="70" width="3" height="6" fill="#111"/>
+                    <rect x="48.5" y="70" width="3" height="6" fill="#111"/>
+                    <rect x="55" y="70" width="3" height="6" fill="#111"/>
+                    <!-- Straw Hat -->
+                    <ellipse cx="50" cy="30" rx="35" ry="5" fill="#d4a853"/>
+                    <path d="M 30 30 Q 50 5 70 30 Z" fill="#d4a853"/>
+                    <path d="M 32 28 Q 50 25 68 28 L 69 31 Q 50 28 31 31 Z" fill="#c62828"/>
+                </svg>
+                Creation<span class="accent">Pirates</span>
             </a>
-            <a href="https://github.com/srijanpradhan" target="_blank" rel="noopener" class="contact-item glass-chip">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-              <span>GitHub</span>
-            </a>
-            <a href="https://linkedin.com/in/srijanpradhan" target="_blank" rel="noopener" class="contact-item glass-chip">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              <span>LinkedIn</span>
-            </a>
-            <a href="https://twitter.com/srijanpradhan" target="_blank" rel="noopener" class="contact-item glass-chip">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-              <span>Twitter</span>
-            </a>
-          </div>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">Voyage</a>
+                <a href="#services" class="nav-link">Specialties</a>
+                <a href="#experience" class="nav-link">Captain's Log</a>
+                <a href="#projects" class="nav-link">Treasure Map</a>
+                <a href="#pricing" class="nav-link">Active Bounties</a>
+                <a href="#skills" class="nav-link">Devil Fruits</a>
+                <a href="#testimonials" class="nav-link">Allied Crews</a>
+                <a href="#contact" class="nav-link">Transponder Snails</a>
+                <button id="crewLoginBtn" class="btn btn-secondary nav-login-btn">Crew Login</button>
+            </div>
+            <div class="log-pose" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
-      </div>
-    </div>
-  </section>
+    </nav>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-brand">
-        <span class="logo-icon">&#9781;</span> Creation<span class="accent">Pirates</span>
-      </div>
-      <p>Designed & Built by <span class="gradient-text">Srijan</span></p>
-      <p class="footer-sub">&copy; 2026. All rights reserved.</p>
+    <!-- 3. Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu-inner">
+            <a href="#about" class="mobile-link">Voyage</a>
+            <a href="#services" class="mobile-link">Specialties</a>
+            <a href="#experience" class="mobile-link">Captain's Log</a>
+            <a href="#projects" class="mobile-link">Treasure Map</a>
+            <a href="#pricing" class="mobile-link">Active Bounties</a>
+            <a href="#skills" class="mobile-link">Devil Fruits</a>
+            <a href="#testimonials" class="mobile-link">Allied Crews</a>
+            <a href="#contact" class="mobile-link">Transponder Snails</a>
+            <button id="mobileCrewLoginBtn" class="mobile-link btn btn-secondary" style="margin-top: 1rem; width: auto; font-family: var(--font-pirate);">Crew Login</button>
+        </div>
     </div>
-  </footer>
 
-  <script src="script.js"></script>
+    <!-- 4. Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge glass-chip">
+                <span class="badge-dot"></span>
+                <span class="badge-text">Available for new voyages</span>
+            </div>
+            <div class="hero-name-wrapper">
+                <svg class="straw-hat" width="130" height="60" viewBox="0 0 130 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <!-- Straw Hat -->
+                    <ellipse cx="65" cy="45" rx="60" ry="10" fill="#d4a853"/>
+                    <path d="M 30 45 Q 65 -10 100 45 Z" fill="#d4a853"/>
+                    <path d="M 33 41 Q 65 35 97 41 L 99 46 Q 65 40 31 46 Z" fill="#c62828"/>
+                </svg>
+                <h1 class="hero-name" data-text="Srijan">Srijan</h1>
+            </div>
+            <p class="hero-title reveal-text">Full-Stack Web Developer <span class="accent">&amp;</span> UI/UX Designer<span class="accent">.</span></p>
+            <p class="hero-subtitle"><span class="typewriter" id="typewriter"></span><span class="typewriter-cursor">|</span></p>
+            <p class="hero-copy reveal-text">A brutally driven developer building high-end web applications, scalable systems, and premium brand identities — sailing the Grand Line of code.</p>
+            <div class="hero-cta reveal-text">
+                <a href="#projects" class="btn btn-primary btn-glow magnetic-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                    </svg>
+                    Explore Treasures
+                </a>
+                <a href="#contact" class="btn btn-secondary magnetic-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    Transponder Snails
+                </a>
+            </div>
+            <div class="hero-scroll-hint">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="5" r="3"></circle>
+                    <line x1="12" y1="22" x2="12" y2="8"></line>
+                    <path d="M5 12H2a10 10 0 0 0 20 0h-3"></path>
+                </svg>
+                <span>Set Sail</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- 6. About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal">
+                <span class="section-num">01.</span>
+                <h2 class="section-title">The Captain's Story</h2>
+                <div class="wanted-stamp">VOYAGE</div>
+            </div>
+            <div class="about-grid">
+                <div class="glass-card about-card gsap-reveal">
+                    <p class="about-lead">I'm scaling a freelancing career and building <strong>Creation Pirates</strong> — a freelance agency focused on high-end web development and graphic design.</p>
+                    <p>I blend technical logic with creative aesthetics, from coding complex systems to editing high-retention videos. Every pixel, every function, every frame — built to convert.</p>
+                    
+                    <!-- Stats -->
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="30">0</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-details gsap-reveal">
+                    <div class="glass-card detail-card">
+                        <div class="detail-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                        </div>
+                        <div>
+                            <strong>Education</strong>
+                            <span>BCA, MSU Vadodara</span>
+                        </div>
+                    </div>
+                    <div class="glass-card detail-card">
+                        <div class="detail-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <div>
+                            <strong>Location</strong>
+                            <span>Vadodara, Gujarat</span>
+                        </div>
+                    </div>
+                    <div class="glass-card detail-card">
+                        <div class="detail-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                        </div>
+                        <div>
+                            <strong>Focus</strong>
+                            <span>Freelancing &amp; Agency Scale</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider wave-flip">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal">
+                <span class="section-num">02.</span>
+                <h2 class="section-title">Ship's Specialties</h2>
+                <div class="wanted-stamp">SERVICES</div>
+            </div>
+            <div class="services-grid">
+                <!-- Service 1: Web Apps -->
+                <div class="glass-card service-card gsap-reveal" data-delay="0">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Grand Line Web Apps</h3>
+                    <p class="service-desc">Tailor-made React, Node.js, and MongoDB solutions built for bulletproof security, speed, and conversion. No slow templates — only high-performance code that crushes your competition.</p>
+                    <ul class="service-features">
+                        <li>Custom Full-Stack Architectures</li>
+                        <li>High-speed headless CMS &amp; API integration</li>
+                        <li>Dynamic, interactive user experiences</li>
+                    </ul>
+                </div>
+                <!-- Service 2: UI/UX & Graphic Design -->
+                <div class="glass-card service-card gsap-reveal" data-delay="150">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path>
+                            <path d="M12 18C15.3137 18 18 15.3137 18 12C18 8.68629 15.3137 6 12 6C8.68629 6 6 8.68629 6 12C6 15.3137 8.68629 18 12 18Z"></path>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3>Premium Brand Identity</h3>
+                    <p class="service-desc">Converting traffic starts with world-class design. We build design systems in Figma, pixel-perfect UI/UX layouts, and high-retention video assets to make your brand instantly memorable.</p>
+                    <ul class="service-features">
+                        <li>Figma Design Systems &amp; Prototypes</li>
+                        <li>User Journey &amp; Interface Strategy</li>
+                        <li>High-Retention Visual Assets &amp; Video</li>
+                    </ul>
+                </div>
+                <!-- Service 3: AI & Automations -->
+                <div class="glass-card service-card gsap-reveal" data-delay="300">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3>Workflow &amp; AI Automation</h3>
+                    <p class="service-desc">Replace manual work with automated pipelines. By pairing Make.com, n8n, and custom scripts, we build background engines that capture leads, process data, and save you thousands in manual labor.</p>
+                    <ul class="service-features">
+                        <li>Automated CRM &amp; Lead Pipelines</li>
+                        <li>n8n &amp; Make.com workflows</li>
+                        <li>Custom AI assistant integrations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- 8. Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal">
+                <span class="section-num">02.</span>
+                <h2 class="section-title">Captain's Log</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item gsap-reveal" data-delay="0">
+                    <div class="timeline-anchor">⚓</div>
+                    <div class="glass-card timeline-card">
+                        <div class="timeline-date">Present</div>
+                        <h3>Founder</h3>
+                        <p class="timeline-org">Creation Pirates</p>
+                        <p>Scaling a freelance agency delivering full-stack development and graphic design solutions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item gsap-reveal" data-delay="150">
+                    <div class="timeline-anchor">⚓</div>
+                    <div class="glass-card timeline-card">
+                        <div class="timeline-date">Past</div>
+                        <h3>Executive Council Innovation Head</h3>
+                        <p class="timeline-org">ANON Global Foundation</p>
+                        <p>Led innovative initiatives and managed creative projects.</p>
+                    </div>
+                </div>
+                <div class="timeline-item gsap-reveal" data-delay="300">
+                    <div class="timeline-anchor">⚓</div>
+                    <div class="glass-card timeline-card">
+                        <div class="timeline-date">Ongoing</div>
+                        <h3>BCA Student</h3>
+                        <p class="timeline-org">The Maharaja Sayajirao University of Baroda</p>
+                        <p>Pursuing Bachelor of Computer Applications.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- 10. Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal">
+                <span class="section-num">03.</span>
+                <h2 class="section-title">Treasure Map</h2>
+                <div class="wanted-stamp">BOUNTY</div>
+            </div>
+            <div class="bounty-grid">
+                <!-- Project 1 -->
+                <div class="glass-card bounty-card gsap-reveal project-trigger" data-delay="0" data-project="project1">
+                    <div class="bounty-poster-top">
+                        <div class="bounty-poster-stamp">WANTED</div>
+                        <div class="project-links">
+                            <a href="#" class="project-link-icon" aria-label="External Link" target="_blank" rel="noopener noreferrer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                            <a href="#" class="project-link-icon" aria-label="Code" target="_blank" rel="noopener noreferrer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="bounty-card-content">
+                        <h3>Syllabus Track-Master (XP Tracker)</h3>
+                        <p>A high-performance productivity web app built with React and Vite, deployed seamlessly on Netlify. Track your syllabus progress like leveling up in a game.</p>
+                        <div class="bounty-tech">
+                            <span>React</span>
+                            <span>Vite</span>
+                            <span>Netlify</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="glass-card bounty-card gsap-reveal project-trigger" data-delay="150" data-project="project2">
+                    <div class="bounty-poster-top">
+                        <div class="bounty-poster-stamp">WANTED</div>
+                        <div class="project-links">
+                            <a href="#" class="project-link-icon" aria-label="External Link" target="_blank" rel="noopener noreferrer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                            <a href="#" class="project-link-icon" aria-label="Code" target="_blank" rel="noopener noreferrer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="bounty-card-content">
+                        <h3>Restaurant Ordering System</h3>
+                        <p>Full-stack architecture designed for efficient order management. Built as a BCA minor project with a focus on scalable backend and clean UI.</p>
+                        <div class="bounty-tech">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>MongoDB</span>
+                            <span>HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="glass-card bounty-card gsap-reveal project-trigger" data-delay="300" data-project="project3">
+                    <div class="bounty-poster-top">
+                        <div class="bounty-poster-stamp">WANTED</div>
+                        <div class="project-links">
+                            <a href="#" class="project-link-icon" aria-label="External Link" target="_blank" rel="noopener noreferrer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            </a>
+                            <a href="#" class="project-link-icon" aria-label="Code" target="_blank" rel="noopener noreferrer">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="bounty-card-content">
+                        <h3>Custom Modding &amp; Game Dev</h3>
+                        <p>Scripting and visual modding for WWE 2K and GTA San Andreas. Custom textures, gameplay tweaks, and community-shared mods.</p>
+                        <div class="bounty-tech">
+                            <span>Scripting</span>
+                            <span>Modding</span>
+                            <span>Visual Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider wave-flip">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal">
+                <span class="section-num">05.</span>
+                <h2 class="section-title">Active Bounties</h2>
+                <div class="wanted-stamp">PACKAGES</div>
+            </div>
+            <div class="pricing-grid">
+                <!-- Package 1: East Blue -->
+                <div class="glass-card pricing-card gsap-reveal" data-delay="0">
+                    <div class="pricing-header">
+                        <span class="pricing-tier">East Blue</span>
+                        <div class="pricing-price"><span class="currency">$</span>1,200<span class="period">+</span></div>
+                        <p class="pricing-tagline">Visual Audit &amp; High-Fidelity UI Design</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Figma UI/UX Prototypes (Up to 5 Key Pages)</li>
+                        <li>Custom Typography &amp; Brand Guidelines</li>
+                        <li>SEO &amp; Conversions Audit</li>
+                        <li>Weekly Sync &amp; 2 Rounds of Revisions</li>
+                        <li>Delivery: 10–14 Days</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary select-tier-btn" data-tier="East Blue">Choose East Blue</a>
+                </div>
+                <!-- Package 2: Grand Line (Featured) -->
+                <div class="glass-card pricing-card featured gsap-reveal" data-delay="150">
+                    <div class="pricing-badge">MOST POPULAR VOYAGE</div>
+                    <div class="pricing-header">
+                        <span class="pricing-tier">Grand Line</span>
+                        <div class="pricing-price"><span class="currency">$</span>3,500<span class="period">+</span></div>
+                        <p class="pricing-tagline">Custom Full-Stack Web Application</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Figma Design &amp; Native Coding (React/Vite)</li>
+                        <li>Scalable Backend (Node.js &amp; MongoDB)</li>
+                        <li>Fully Responsive &amp; Ultra-Fast Loading</li>
+                        <li>Basic Automation (Lead Form -&gt; CRM/Email)</li>
+                        <li>3 Months of Post-Launch Maintenance</li>
+                        <li>Delivery: 3–4 Weeks</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-glow select-tier-btn" data-tier="Grand Line">Choose Grand Line</a>
+                </div>
+                <!-- Package 3: Pirate King -->
+                <div class="glass-card pricing-card gsap-reveal" data-delay="300">
+                    <div class="pricing-header">
+                        <span class="pricing-tier">Pirate King</span>
+                        <div class="pricing-price"><span class="currency">$</span>6,000<span class="period">+</span></div>
+                        <p class="pricing-tagline">Complete Custom CRM / Enterprise System</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>Full Platform Architecture &amp; Custom Database</li>
+                        <li>Advanced AI Automations &amp; Integrations</li>
+                        <li>Custom Dashboard &amp; Admin Control Panel</li>
+                        <li>Premium High-Retention Video &amp; Graphics</li>
+                        <li>Priority Slack/Call Support &amp; 6 Months Maintenance</li>
+                        <li>Delivery: 6–8 Weeks</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary select-tier-btn" data-tier="Pirate King">Choose Pirate King</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- 12. Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal">
+                <span class="section-num">06.</span>
+                <h2 class="section-title">Devil Fruit Powers</h2>
+            </div>
+            <div class="skills-container">
+                <div class="glass-card skill-group gsap-reveal" data-delay="0">
+                    <div class="skill-group-header">
+                        <div class="skill-group-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"></path><path d="M13 19l6-6"></path><path d="M16 16l4 4"></path><path d="M19 21l2-2"></path></svg>
+                        </div>
+                        <h3>Haki Abilities (Core Development)</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="devil-fruit-tag">JavaScript</span>
+                        <span class="devil-fruit-tag">React.js</span>
+                        <span class="devil-fruit-tag">Node.js</span>
+                        <span class="devil-fruit-tag">Express.js</span>
+                        <span class="devil-fruit-tag">HTML</span>
+                        <span class="devil-fruit-tag">CSS</span>
+                        <span class="devil-fruit-tag">MongoDB</span>
+                        <span class="devil-fruit-tag">SQL</span>
+                        <span class="devil-fruit-tag">Python</span>
+                        <span class="devil-fruit-tag">Java</span>
+                        <span class="devil-fruit-tag">C++</span>
+                    </div>
+                </div>
+                <div class="glass-card skill-group gsap-reveal" data-delay="150">
+                    <div class="skill-group-header">
+                        <div class="skill-group-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path></svg>
+                        </div>
+                        <h3>Gear Techniques (Creative & AI Tools)</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="devil-fruit-tag">DaVinci Resolve</span>
+                        <span class="devil-fruit-tag">Premiere Pro</span>
+                        <span class="devil-fruit-tag">Figma</span>
+                        <span class="devil-fruit-tag">Canva</span>
+                        <span class="devil-fruit-tag">Cursor AI</span>
+                        <span class="devil-fruit-tag">Make.com</span>
+                        <span class="devil-fruit-tag">n8n</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider wave-flip">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal">
+                <span class="section-num">07.</span>
+                <h2 class="section-title">Allied Crews</h2>
+                <div class="wanted-stamp">TESTIMONIALS</div>
+            </div>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="glass-card testimonial-card gsap-reveal" data-delay="0">
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">“Srijan didn’t just code our website; he engineered a digital weapon. Our conversion rate jumped by 42% in the first month. He operates with the speed and efficiency of a true captain.”</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MT</div>
+                        <div class="author-info">
+                            <strong>Marcus Thorne</strong>
+                            <span>Founder, Veloce Digital</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="glass-card testimonial-card gsap-reveal" data-delay="150">
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">“The AI workflow Srijan designed for us saves our sales team 15+ hours every single week. His logic is absolute, and he is incredibly easy to communicate with. Highly recommended!”</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SK</div>
+                        <div class="author-info">
+                            <strong>Sarah Koenig</strong>
+                            <span>Operations Director, Zenith Labs</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="glass-card testimonial-card gsap-reveal" data-delay="300">
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">“Creation Pirates delivers top-tier results. They took our complex ordering flow and simplified it into a gorgeous, conversion-focused user journey. Pure gold.”</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AP</div>
+                        <div class="author-info">
+                            <strong>Aniket Patel</strong>
+                            <span>Product Lead, MSU Tech Hub</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- 14. Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal">
+                <span class="section-num">08.</span>
+                <h2 class="section-title">Transponder Snails</h2>
+            </div>
+            <div class="contact-wrapper gsap-reveal">
+                <div class="glass-card contact-card">
+                    <div class="contact-text">
+                        <p class="contact-lead">Want to join the crew?</p>
+                        <p>Whether it's a full-stack web app, brand identity, or a creative collab — reach out through the Transponder Snails. Let's set sail together.</p>
+                    </div>
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" " autocomplete="name">
+                            <label for="name">Your Name</label>
+                            <span class="form-error" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" " autocomplete="email" spellcheck="false">
+                            <label for="email">Your Email</label>
+                            <span class="form-error" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group select-group">
+                            <select id="voyage" name="voyage" required>
+                                <option value="" disabled selected hidden>Select your Voyage…</option>
+                                <option value="East Blue">East Blue Tier (UI/UX &amp; Audit) — $1,200+</option>
+                                <option value="Grand Line">Grand Line Tier (Full-Stack Web App) — $3,500+</option>
+                                <option value="Pirate King">Pirate King Tier (CRM &amp; Automation) — $6,000+</option>
+                                <option value="Custom Quest">Custom Quest (Other / Collaboration)</option>
+                            </select>
+                            <label for="voyage">Voyage Package</label>
+                            <span class="form-error" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                            <span class="form-error" aria-live="polite"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow magnetic-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                            Send Message
+                        </button>
+                    </form>
+                    <div class="contact-links">
+                        <a href="mailto:srijan@creationpirates.com" class="contact-item glass-chip">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            srijan@creationpirates.com
+                        </a>
+                        <a href="https://github.com/srijan123-sys" target="_blank" rel="noopener noreferrer" class="contact-item glass-chip">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/srijan-pradhan-1a7113241/" target="_blank" rel="noopener noreferrer" class="contact-item glass-chip">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            LinkedIn
+                        </a>
+                        <a href="https://x.com/srijanpradhan" target="_blank" rel="noopener noreferrer" class="contact-item glass-chip">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                            X
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <div class="wave-divider wave-flip">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- Suggestion Section -->
+    <section id="suggestions" class="section">
+        <div class="container">
+            <div class="section-header gsap-reveal">
+                <span class="section-num">09.</span>
+                <h2 class="section-title">Captain’s Logbook</h2>
+                <div class="wanted-stamp">SUGGESTIONS</div>
+            </div>
+            <div class="suggestion-wrapper gsap-reveal">
+                <div class="glass-card suggestion-card">
+                    <p class="suggestion-lead">Leave your mark on our map!</p>
+                    <p class="suggestion-sub">Have suggestions for the ship, feature ideas, or feedback on our course? Record them in the Captain’s Logbook.</p>
+                    <form class="suggestion-form" id="suggestionForm" novalidate>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <input type="text" id="sugName" name="sugName" required placeholder=" " autocomplete="name">
+                                <label for="sugName">Pirate Name</label>
+                                <span class="form-error" aria-live="polite"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="sugEmail" name="sugEmail" required placeholder=" " autocomplete="email" spellcheck="false">
+                                <label for="sugEmail">Contact Email</label>
+                                <span class="form-error" aria-live="polite"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="sugText" name="sugText" rows="3" required placeholder=" "></textarea>
+                            <label for="sugText">Your Suggestion / Log Entry</label>
+                            <span class="form-error" aria-live="polite"></span>
+                        </div>
+                        <button type="submit" class="btn btn-secondary btn-glow magnetic-btn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 20h9"></path>
+                                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                            </svg>
+                            Record Entry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. Footer Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/>
+        </svg>
+    </div>
+
+    <!-- 16. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-brand">
+                <svg width="20" height="20" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="20" y="70" width="60" height="8" rx="4" transform="rotate(25 50 74)" fill="#e0e0e0"/>
+                    <rect x="20" y="70" width="60" height="8" rx="4" transform="rotate(-25 50 74)" fill="#e0e0e0"/>
+                    <circle cx="50" cy="50" r="20" fill="#f5f5f5"/>
+                    <rect x="40" y="65" width="20" height="15" fill="#f5f5f5"/>
+                    <ellipse cx="50" cy="30" rx="35" ry="5" fill="#d4a853"/>
+                    <path d="M 30 30 Q 50 5 70 30 Z" fill="#d4a853"/>
+                    <path d="M 32 28 Q 50 25 68 28 L 69 31 Q 50 28 31 31 Z" fill="#c62828"/>
+                </svg>
+                Creation<span class="accent">Pirates</span>
+            </div>
+            <p>Built on the Grand Line by <span class="gradient-text">Srijan</span></p>
+            <p class="footer-sub">&copy; 2026. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="payModalTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content payment-modal-content glass-card">
+            <button class="modal-close" id="payModalClose" aria-label="Close modal">&times;</button>
+            <div class="payment-layout">
+                <!-- Left Column: Package summary -->
+                <div class="payment-summary">
+                    <h2 id="payModalTitle">Bounty Checkout</h2>
+                    <div class="summary-card glass-card">
+                        <span class="summary-label">Selected voyage</span>
+                        <h3 id="summaryVoyage">Grand Line Voyage</h3>
+                        <div class="summary-price"><span class="currency">$</span><span id="summaryCost">3,500</span></div>
+                        <p class="summary-desc">Creation Pirates Development Contract Escrow</p>
+                    </div>
+                    <div class="escrow-badge">
+                        <span>🛡️ Secured via Pirate Alliance Escrow</span>
+                    </div>
+                </div>
+                <!-- Right Column: Checkout steps -->
+                <div class="payment-details">
+                    <!-- Method Selector Tabs -->
+                    <div class="payment-tabs">
+                        <button class="pay-tab active" data-tab="card">💳 Card</button>
+                        <button class="pay-tab" data-tab="upi">📱 UPI</button>
+                        <button class="pay-tab" data-tab="gold">🪙 Berries</button>
+                    </div>
+                    
+                    <div class="payment-tab-content">
+                        <!-- Card Checkout Form -->
+                        <form id="cardPaymentForm" class="pay-form active" data-method="card">
+                            <div class="form-group">
+                                <input type="text" id="cardHolder" name="cardHolder" required placeholder=" ">
+                                <label for="cardHolder">Cardholder Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="cardNumber" name="cardNumber" maxlength="19" required placeholder=" " autocomplete="cc-number">
+                                <label for="cardNumber">Card Number</label>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <input type="text" id="cardExpiry" name="cardExpiry" maxlength="5" required placeholder=" " autocomplete="cc-exp">
+                                    <label for="cardExpiry">Expiry (MM/YY)</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="password" id="cardCvv" name="cardCvv" maxlength="3" required placeholder=" " autocomplete="cc-csc">
+                                    <label for="cardCvv">CVV</label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-glow pay-submit-btn">Pay Bounty</button>
+                        </form>
+                        
+                        <!-- UPI Checkout Form -->
+                        <form id="upiPaymentForm" class="pay-form" data-method="upi">
+                            <p class="payment-instructions">Enter your UPI VPA to request payment or scan the Straw Hat QR code.</p>
+                            <div class="form-group">
+                                <input type="text" id="upiId" name="upiId" placeholder=" " required>
+                                <label for="upiId">UPI ID (e.g., luffy@ybl)</label>
+                            </div>
+                            <div class="qr-container">
+                                <!-- Dummy QR SVG -->
+                                <svg width="120" height="120" viewBox="0 0 100 100" class="dummy-qr" aria-hidden="true">
+                                    <rect width="100" height="100" fill="white" rx="4"/>
+                                    <!-- QR Corners -->
+                                    <rect x="5" y="5" width="20" height="20" fill="black"/>
+                                    <rect x="8" y="8" width="14" height="14" fill="white"/>
+                                    <rect x="11" y="11" width="8" height="8" fill="black"/>
+                                    <rect x="75" y="5" width="20" height="20" fill="black"/>
+                                    <rect x="78" y="8" width="14" height="14" fill="white"/>
+                                    <rect x="81" y="11" width="8" height="8" fill="black"/>
+                                    <rect x="5" y="75" width="20" height="20" fill="black"/>
+                                    <rect x="8" y="78" width="14" height="14" fill="white"/>
+                                    <rect x="11" y="81" width="8" height="8" fill="black"/>
+                                    <!-- Straw Hat in center -->
+                                    <path d="M 35 50 Q 50 35 65 50 Z" fill="#d4a853"/>
+                                    <path d="M 36 48 Q 50 45 64 48 L 65 51 Q 50 48 35 51 Z" fill="#c62828"/>
+                                    <!-- Random QR Blocks -->
+                                    <rect x="35" y="15" width="10" height="5" fill="black"/>
+                                    <rect x="50" y="25" width="5" height="15" fill="black"/>
+                                    <rect x="15" y="40" width="15" height="10" fill="black"/>
+                                    <rect x="70" y="40" width="10" height="10" fill="black"/>
+                                    <rect x="40" y="70" width="15" height="5" fill="black"/>
+                                    <rect x="65" y="65" width="10" height="15" fill="black"/>
+                                </svg>
+                                <span style="display: block; margin-top: 0.5rem; font-size: 0.8rem; font-family: var(--mono); color: var(--text-dim);">Scan Log Pose QR</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-glow pay-submit-btn">Verify &amp; Pay</button>
+                        </form>
+                        
+                        <!-- Gold Berries Checkout -->
+                        <form id="goldPaymentForm" class="pay-form" data-method="gold">
+                            <p class="payment-instructions">Select your pirate crew alliance or deposit real gold coins in escrow.</p>
+                            <div class="form-group select-group">
+                                <select id="alliance" name="alliance" required>
+                                    <option value="" disabled selected hidden>Choose your Alliance…</option>
+                                    <option value="strawhat">Straw Hat Grand Fleet (0% fee)</option>
+                                    <option value="redhair">Red Hair Pirates Alliance</option>
+                                    <option value="revolution">Revolutionary Army Escrow</option>
+                                    <option value="heart">Heart Pirates Support Fund</option>
+                                </select>
+                                <label for="alliance">Escrow Alliance</label>
+                            </div>
+                            <div class="berry-conversion" style="margin-bottom: 1.5rem; text-align: center;">
+                                <span class="berries-value" style="display: block; font-family: var(--font-pirate); font-size: 1.5rem; color: var(--gold-light);">💰 Bounty: <span id="berryPrice">350,000,000</span> ฿ (Berries)</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-glow pay-submit-btn">Authorize Escrow</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <!-- Success Screen Overlay -->
+            <div class="payment-success-screen" id="paymentSuccessScreen">
+                <svg class="success-icon" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--gold); margin-bottom: 1rem;">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <h3>Bounty Escrowed!</h3>
+                <p style="margin-bottom: 1rem; font-family: var(--mono); font-size: 0.9rem; color: var(--gold-light);">Transaction ID: <code id="paymentTxId">TX-STRWH-74329</code></p>
+                <p class="success-blurb" style="max-width: 400px; margin: 0 auto 1.5rem auto; font-size: 0.9rem; color: var(--text-dim);">Payment receipt logged in the Log Pose. The Creation Pirates crew has received your order transmission. Prepare to set sail! ⛵</p>
+                <button class="btn btn-secondary" id="paymentSuccessClose">Dismiss</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content login-modal-content glass-card" style="max-width: 400px; padding: 2.5rem;">
+            <button class="modal-close" id="loginModalClose" aria-label="Close modal">&times;</button>
+            <div class="login-body">
+                <!-- Sign In Container -->
+                <div id="signInContainer">
+                    <div class="login-header" style="text-align: center; margin-bottom: 1.5rem;">
+                        <svg class="login-skull" width="48" height="48" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="margin-bottom: 0.5rem;">
+                            <circle cx="50" cy="50" r="20" fill="#f5f5f5"/>
+                            <rect x="40" y="65" width="20" height="15" fill="#f5f5f5"/>
+                            <circle cx="43" cy="48" r="4" fill="#111"/>
+                            <circle cx="57" cy="48" r="4" fill="#111"/>
+                            <ellipse cx="50" cy="30" rx="35" ry="5" fill="#d4a853"/>
+                            <path d="M 30 30 Q 50 5 70 30 Z" fill="#d4a853"/>
+                        </svg>
+                        <h2 id="loginTitle" style="font-family: var(--font-pirate); font-size: 1.8rem; color: var(--gold-light);">Crew Authentication</h2>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0.25rem 0 0 0;">Enter your credentials to access the Captain's Cabin.</p>
+                    </div>
+                    <form id="loginForm" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="username" name="username" required placeholder=" ">
+                            <label for="username">Username (Hint: Captain)</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="loginEmail" name="loginEmail" required placeholder=" " autocomplete="email" spellcheck="false">
+                            <label for="loginEmail">Email Address (Hint: srijan@creationpirates.com)</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" id="password" name="password" required placeholder=" ">
+                            <label for="password">Password (Hint: strawhat)</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow" style="width: 100%; justify-content: center; margin-bottom: 1rem;">Authenticate</button>
+                        <p style="font-size: 0.8rem; text-align: center; color: var(--text-muted); margin: 0;">
+                            New Strawhat? <a href="#" id="toSignUpLink" style="color: var(--gold-light); text-decoration: underline;">Join the Crew</a>
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Sign Up Container (Hidden by default) -->
+                <div id="signUpContainer" style="display: none;">
+                    <div class="login-header" style="text-align: center; margin-bottom: 1.5rem;">
+                        <svg class="login-skull" width="48" height="48" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="margin-bottom: 0.5rem;">
+                            <circle cx="50" cy="50" r="20" fill="#f5f5f5"/>
+                            <rect x="40" y="65" width="20" height="15" fill="#f5f5f5"/>
+                            <circle cx="43" cy="48" r="4" fill="#111"/>
+                            <circle cx="57" cy="48" r="4" fill="#111"/>
+                            <ellipse cx="50" cy="30" rx="35" ry="5" fill="#d4a853"/>
+                            <path d="M 30 30 Q 50 5 70 30 Z" fill="#d4a853"/>
+                            <path d="M 32 28 Q 50 25 68 28 L 69 31 Q 50 28 31 31 Z" fill="#c62828"/>
+                        </svg>
+                        <h2 style="font-family: var(--font-pirate); font-size: 1.8rem; color: var(--gold-light);">Sign Up</h2>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0.25rem 0 0 0;">Register your name in the Nakama roster.</p>
+                    </div>
+                    <form id="registerForm" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="regUsername" name="regUsername" required placeholder=" ">
+                            <label for="regUsername">Choose Username</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="regEmail" name="regEmail" required placeholder=" " autocomplete="email" spellcheck="false">
+                            <label for="regEmail">Email Address</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" id="regPassword" name="regPassword" required placeholder=" ">
+                            <label for="regPassword">Passcode</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" id="regConfirmPassword" name="regConfirmPassword" required placeholder=" ">
+                            <label for="regConfirmPassword">Confirm Passcode</label>
+                            <span class="form-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow" style="width: 100%; justify-content: center; margin-bottom: 1rem;">Join the Crew</button>
+                        <p style="font-size: 0.8rem; text-align: center; color: var(--text-muted); margin: 0;">
+                            Already a Strawhat? <a href="#" id="toSignInLink" style="color: var(--gold-light); text-decoration: underline;">Sign In</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content glass-card">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-body">
+                <h2 id="modalTitle" class="modal-title"></h2>
+                <div class="modal-meta"></div>
+                <p class="modal-description"></p>
+                <div class="modal-tech"></div>
+                <div class="modal-links"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js" defer></script>
 </body>
 </html>
